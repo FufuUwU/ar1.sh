@@ -9,7 +9,7 @@ import Icons from 'unplugin-icons/vite';
 
 export default defineConfig({
         plugins: [
-			 	Icons(),
+			 	Icons({ compiler: 'svelte', scale: 1 }),
                 sveltekit({
                         compilerOptions: {
                                 // Force runes mode for the project, except for libraries. Can be removed in svelte 6.
