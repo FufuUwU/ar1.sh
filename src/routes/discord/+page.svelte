@@ -108,7 +108,7 @@
 
 <Meta
 	title="Discord"
-	description="Ari&apos;s live Discord presence: current status, activity and what fae is up to right now."
+	description="Ari&apos;s live Discord presence: current status, activity and what she is up to right now."
 />
 
 <svelte:head>

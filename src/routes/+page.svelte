@@ -52,14 +52,14 @@
 
 <Meta
 	title="Ari"
-	description="Ari, an AI-neutral software developer and music enthusiast. Projects, languages, live Discord presence and more."
+	description="Ari, an Anti-AI Software Developer and Gaming No-Life. Projects, languages, live Discord presence and more."
 />
 
 <section class="hero">
 	<div class="wrap">
 		<p class="eyebrow">Meow</p>
 		<h1>Ari</h1>
-		<p class="subtitle">AI-Neutral Software Developer ▪ Music Enthusiast</p>
+		<p class="subtitle">Anti-AI Software Developer ▪ Gaming No-Life</p>
 		<div class="intro">
 			<p class="lede">
 				I&apos;ve been programming for five years, starting out writing websites in basic HTML

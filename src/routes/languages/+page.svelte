@@ -107,7 +107,7 @@
 
 <Meta
 	title='My Languages'
-	description='The programming languages Ari writes in, with a breakdown of code across faer GitHub repos.'
+	description='The programming languages Ari writes in, with a breakdown of code across her GitHub repos.'
 />
 
 <section class='hero'>

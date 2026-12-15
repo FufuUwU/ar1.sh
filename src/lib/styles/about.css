@@ -124,14 +124,14 @@
 /* Tooltips are desktop only */
 @media (hover: none), (max-width: 48rem) {
 	.trans[data-tooltip]::after,
-	.poly[data-tooltip]::after,
-	.fae[data-tooltip]::after {
+	.lesbian[data-tooltip]::after,
+	.nb[data-tooltip]::after {
 		display: none;
 	}
 
 	.trans,
-	.poly,
-	.fae {
+	.lesbian,
+	.nb {
 		cursor: auto;
 	}
 }
