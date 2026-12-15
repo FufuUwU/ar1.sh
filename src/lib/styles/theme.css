@@ -1,0 +1,72 @@
+/*
+ * src/lib/styles/theme.css
+ * DASL-1.2 — (c) Ari
+ */
+
+:root {
+    --bg: #03050c;
+    --raised: rgb(152 167 218 / 3.5%);
+    --line: rgb(152 167 218 / 9%);
+    --text: #dbe2f2;
+    --muted: #98a7da;
+    --accent: #90cdf6;
+    --accent-dim: rgb(144 205 246 / 14%);
+
+    color-scheme: dark;
+    font-family: 'Bricolage Grotesque', system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+:root.use-opendyslexic {
+    font-family: 'OpenDyslexic', sans-serif, monospace;
+}
+
+/* Discord status colours, for anything with a data-status attribute */
+
+[data-status='online'] {
+    --status: #7fd1b9;
+}
+
+[data-status='idle'] {
+    --status: #e2c98a;
+}
+
+[data-status='dnd'] {
+    --status: #e06a8e;
+}
+
+[data-status='offline'] {
+    --status: #6b78a3;
+}
+
+[data-status='streaming'] {
+    --status: #aa8fd0;
+}
+
+:root[data-appearance='greyscale'] {
+    --accent: #b8c4e6;
+    --accent-dim: rgb(184 196 230 / 14%);
+    filter: grayscale(1);
+}
+
+:root[data-appearance='colourblind'] {
+    --accent: #f0d98c;
+    --accent-dim: rgb(240 217 140 / 16%);
+}
+
+[data-appearance='colourblind'] [data-status='online'] {
+    --status: #90cdf6;
+}
+
+[data-appearance='colourblind'] [data-status='idle'] {
+    --status: #f0d98c;
+}
+
+[data-appearance='colourblind'] [data-status='dnd'] {
+    --status: #e8a87c;
+}
+
+[data-appearance='colourblind'] [data-status='streaming'] {
+    --status: #aa8fd0;
+}

@@ -1,0 +1,16 @@
+{
+	"extends": "$app/tsconfig",
+	"compilerOptions": {
+		// worker-configuration.d.ts imports the built Worker, so without this
+		// svelte-check type-checks the whole compiled bundle after a build
+		"checkJs": false,
+
+		// Resolve extensionless TypeScript imports under the package's #lib alias.
+		"paths": {
+			"#lib": ["./src/lib/index.ts"],
+			"#lib/*": ["./src/lib/*"]
+		}
+	},
+	"include": ["src", "test", "*"],
+	"exclude": ["src/service-worker"]
+}

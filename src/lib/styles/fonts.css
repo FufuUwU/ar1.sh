@@ -1,0 +1,37 @@
+/* src/lib/styles/fonts.css
+ * DASL-1.2 — (c) Ari
+ */
+
+ @font-face {
+	font-family: 'OpenDyslexic';
+	size-adjust: 80%;
+	src: url('../fonts/opendyslexic/opendyslexic-latin-400-normal.woff2') format('woff2');
+	font-weight: 400;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'OpenDyslexic';
+	size-adjust: 80%;
+	src: url('../fonts/opendyslexic/opendyslexic-latin-400-italic.woff2') format('woff2');
+	font-weight: 400;
+	font-style: italic;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'OpenDyslexic';
+	size-adjust: 80%;
+	src: url('../fonts/opendyslexic/opendyslexic-latin-700-normal.woff2') format('woff2');
+	font-weight: 700;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'OpenDyslexic';
+	size-adjust: 80%;
+	src: url('../fonts/opendyslexic/opendyslexic-latin-700-italic.woff2') format('woff2');
+	font-weight: 700;
+	font-style: italic;
+	font-display: swap;
+}

@@ -1,0 +1,20 @@
+# deploy/ari-web.service
+[Unit]
+Description=Ari's website
+
+[Service]
+Type=exec
+User=sandrone
+WorkingDirectory=/srv/ari/web
+Environment=NODE_ENV=production
+Environment=HOST=127.0.0.1
+Environment=PORT=3200
+Environment=ORIGIN=https://ar1.sh
+ExecStart=/usr/local/bin/bun ./build
+Restart=on-failure
+RestartSec=2s
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
