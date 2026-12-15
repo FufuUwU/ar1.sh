@@ -5,11 +5,7 @@ import {
 	blueskyUrl,
 	contactEmail,
 	discordInvite,
-	gitUrl,
-	linkedinUrl,
-	twitchUrl,
-	twitterUrl,
-	youtubeUrl
+	gitUrl
 } from '#lib';
 import type { SearchItem } from '#lib/scripts/search.ts';
 
@@ -120,28 +116,6 @@ const LINKS: SearchItem[] = [
 		title: 'Bluesky',
 		url: blueskyUrl
 	},
-	{
-		kind: 'link',
-		title: 'X / Twitter',
-		url: twitterUrl
-	},
-	{
-		kind: 'link',
-		title: 'LinkedIn',
-		url: linkedinUrl
-	},
-	{
-		kind: 'link',
-		title: 'Twitch',
-		url: twitchUrl,
-		keywords: ['stream']
-	},
-	{
-		kind: 'link',
-		title: 'YouTube',
-		url: youtubeUrl,
-		keywords: ['video']
-	}
 ];
 
 export function GET() {
