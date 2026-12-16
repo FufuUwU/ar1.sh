@@ -60,7 +60,7 @@
 					],
 					accessory: {
 						type: 11,
-						media: { url: websiteUrl + '/favicon.webp' }
+						media: { url: websiteUrl + '/media/favicon.webp' }
 					}
 				},
 				{ type: 14 },

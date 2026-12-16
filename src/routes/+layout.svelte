@@ -35,7 +35,7 @@
 	<meta property="og:site_name" content="Ari" />
 	<meta property="og:type" content="website" />
 	<meta property="og:locale" content="en_GB" />
-	<meta property="og:image" content="{websiteUrl}/favicon.webp" />
+	<meta property="og:image" content="{websiteUrl}/media/favicon.webp" />
 	<meta property="og:image:width" content="512" />
 	<meta property="og:image:height" content="512" />
 	<meta property="og:image:alt" content="Ari&apos;s site icon" />
