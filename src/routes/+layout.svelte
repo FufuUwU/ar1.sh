@@ -40,7 +40,6 @@
 	<meta property="og:image:height" content="512" />
 	<meta property="og:image:alt" content="Ari&apos;s site icon" />
 	<meta name="twitter:card" content="summary" />
-	<meta name="twitter:site" content="@DoughminCEO" />
 </svelte:head>
 
 <Header />

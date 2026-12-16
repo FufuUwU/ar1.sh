@@ -37,7 +37,7 @@
 	<VisitorCounter />
 
 	<div class="footer-controls">
-		<a class="no-ai" href="/ai" title="Read my AI statement">
+		<a class="no-ai" href="https://notbyai.fyi/#not-by-ai-mission" target="_blank">
 			<img src="/no-ai.svg" alt="Developed by a human, not by AI" width="131" height="42" />
 		</a>
 		<button type="button" aria-haspopup="dialog" onclick={() => settingsDialog.showModal()}>
