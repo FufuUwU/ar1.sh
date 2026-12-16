@@ -15,23 +15,22 @@
 		eager?: boolean;
 	};
 
-	const BUTTON_BASE = `${mediaBase}/img/88x31/`;
+	const BUTTON_BASE = ``;
 
 	const BUTTONS: Button[] = [
-		{ img: '/media/88x31/monster.png', alt: 'MONSTER' },
         { img: '/media/88x31/antifa.gif', alt: 'antifa' },
         { img: '/media/88x31/microslop.gif', alt: 'microslop' },
-        { img: '/media/88x31/transnow2.png', alt: 'transnow2' },
-        { img: '/media/88x31/repair.gif', alt: 'repair' },
-        { img: '/media/88x31/meltice.jpg', alt: 'meltice' },
-        { img: '/media/88x31/girlsnow.gif', alt: 'girlsnow' },
-        { img: '/media/88x31/blink.png', alt: 'blink' },
+        { img: '/media/88x31/transnow2.gif', alt: 'transnow2' },
+        { img: '/media/88x31/repair.jpg', alt: 'repair' },
+        { img: '/media/88x31/meltice.gif', alt: 'meltice' },
+        { img: '/media/88x31/girlsnow.png', alt: 'girlsnow' },
+        { img: '/media/88x31/blink.gif', alt: 'blink' },
         { img: '/media/88x31/estrogen.gif', alt: 'estrogen' },
         { img: '/media/88x31/linux.gif', alt: 'linux' },
         { img: '/media/88x31/ukraine.gif', alt: 'ukraine' },
         { img: '/media/88x31/firefox.gif', alt: 'firefox' },
         { img: '/media/88x31/skirt.gif', alt: 'skirt' },
-        { img: '/media/88x31/nf.gif', alt: 'MONSTER' },
+        { img: '/media/88x31/nft.gif', alt: 'nft' },
         { img: '/media/88x31/killmenow.gif', alt: 'MONSTER' }
 
 ]
