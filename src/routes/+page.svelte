@@ -70,7 +70,7 @@
 				Primarily Python, but I&apos;ve expanded into
 				<a href="/languages">more languages</a>
 				<br />
-				You can find more <a href="/about">about me here.</a>
+				You can find more about me <a href="/about">here</a> or view my projects <a href="/projects">here.</a> 
 			</p>
 			<figure class="selfie-box" class:revealed>
 				<div class="selfie-photo">
