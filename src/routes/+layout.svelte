@@ -29,8 +29,8 @@
 </script>
 
 <svelte:head>
-	<link rel="icon" href="/favicon.webp" type="image/svg+xml" />
-	<link rel="apple-touch-icon" href="/favicon.webp" />
+	<link rel="icon" href="/media/favicon.webp"  type="image/svg+xml" />
+	<link rel="apple-touch-icon" href="/media/favicon.webp"  />
 
 	<meta property="og:site_name" content="Ari" />
 	<meta property="og:type" content="website" />

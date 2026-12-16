@@ -52,14 +52,14 @@
 
 <Meta
 	title="Ari"
-	description="Ari, an Anti-AI Software Developer and Gaming No-Life. Projects, languages, live Discord presence and more."
+	description="Ari, a mostly Anti-AI Software Developer and Gaming No-Life. Projects, languages, live Discord presence and more."
 />
 
 <section class="hero">
 	<div class="wrap">
 		<p class="eyebrow">Meow</p>
 		<h1>Ari</h1>
-		<p class="subtitle">Anti-AI Software Developer ▪ Gaming No-Life</p>
+		<p class="subtitle">Mostly Anti-AI Software Developer ▪ Gaming No-Life</p>
 		<div class="intro">
 			<p class="lede">
 				I&apos;ve been programming for five years, starting out writing websites in basic HTML
@@ -77,12 +77,12 @@
 					<SelfieFlip
 						{revealed}
 						from={{
-							src: '/favicon.webp',
+							src: '/media/favicon.webp',
 							alt: '',
 							width: 400,
 							height: 400
 						}}
-						to={{ src: '/avatar.gif', alt: "Ari's avatar", width: 400, height: 400 }}
+						to={{ src: '/media/avatar.gif', alt: "Ari's avatar", width: 400, height: 400 }}
 					/>
 
 					{#if status}
@@ -107,7 +107,7 @@
 		<p class="now">
 			<span class="now-item">
 				<span class="now-icon now-heart" aria-hidden="true"><IcFavorite /></span>
-				<span>In a relationship with <strong>Columbina</strong></span>
+				<span>Columbina,,,</span>
 			</span>
 		</p>
 	</div>

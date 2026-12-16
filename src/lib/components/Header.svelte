@@ -18,7 +18,7 @@
 
 <header>
 	<a class="brand" href="/">
-		<img src="/favicon.webp" alt="Site Favicon" width="32" height="32" />
+		<img src="/media/favicon.webp"  alt="Site Favicon" width="32" height="32" />
 		<span class="brand-name">{websiteDomain}</span>
 	</a>
 	<nav>

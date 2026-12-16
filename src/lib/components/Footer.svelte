@@ -22,7 +22,7 @@
 <footer>
 	<p class="footer-line">
 		<span class="footer-brand">
-			<img src="/favicon.webp" alt="" width="20" height="20" />
+			<img src="/media/favicon.webp"  alt="" width="20" height="20" />
 			{websiteDomain}
 		</span>
 
